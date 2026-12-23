@@ -7,7 +7,7 @@ from hampath import count_walks, count_ham_path
 def main():
     while True:
         try:
-            nodes_between_s_and_t = int(input("Enter number of nodes between s and t:\n"))
+            nodes_between_s_and_t = int(input("Enter number of nodes between s and t (recommended between 3 and 10):\n"))
         except ValueError:
             print("please enter a number")
             continue
@@ -18,7 +18,7 @@ def main():
     
     while True:
         try:
-            probabillity_factor =  float(input("Enter probabillity factor p for node connections:\n"))
+            probabillity_factor =  float(input("Enter probabillity factor p for node connections (between 0 and 1):\n"))
         except ValueError:
             print("please enter a number")
             continue
