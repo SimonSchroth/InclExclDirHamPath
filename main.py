@@ -7,7 +7,7 @@ from hampath import count_walks, count_ham_path
 def main():
     while True:
         try:
-            nodes_between_s_and_t = int(input("Enter number of nodes between s and t (recommended between 3 and 10):\n"))
+            nodes_between_s_and_t = int(input("Enter number of nodes between s and t (recommended between 3 and 20):\n"))
         except ValueError:
             print("please enter a number")
             continue
